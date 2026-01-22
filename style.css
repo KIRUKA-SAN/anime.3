@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0b;
+    font-family: 'Noto Serif JP', serif;
+    color: white;
+}
+
+
+.kiruka {
+    margin: 30px;
+    padding: 25px;
+    border: 1px solid #ff2d2d;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.kiruka h1 {
+    color: #ff2d2d;
+    font-size: 48px;
+}
+
+.kiruka h3 {
+    margin-top: 15px;
+    color: #dddddd;
+}
+
+
+.anime_products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.anime_products input {
+    width: 250px;
+    padding: 14px;
+    background: #141414;
+    border: 1px solid #ff2d2d;
+    border-radius: 14px;
+    color: white;
+    outline: none;
+}
+
+
+.anime_click {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.anime_click button {
+    padding: 14px 40px;
+    border-radius: 25px;
+    border: none;
+    background: #ff2d2d;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px;
+}
+
+.card {
+    width: 360px;
+    background: #121212;
+    border: 1px solid #ff2d2d;
+    border-radius: 22px;
+    padding: 18px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.card h2 {
+    margin-top: 12px;
+    color: #ff2d2d;
+}
+
+.card p {
+    margin-top: 8px;
+}
+
+.del {
+    margin-top: 15px;
+    padding: 10px 30px;
+    border-radius: 20px;
+    border: none;
+    background: #ff2d2d;
+    color: white;
+    cursor: pointer;
+}
